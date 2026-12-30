@@ -26,27 +26,27 @@
 - [x] 11. Capturar respuestas HTTP incorrectas y mostrar mensajes de error comprensibles
 
 ### Bloque 4: Panel de Tokens y Métricas (5 tareas)
-- [ ] 12. Leer el objeto usage de cada respuesta real de Groq
-- [ ] 13. Acumular y mostrar los tokens de prompt
-- [ ] 14. Acumular y mostrar los tokens de completado
-- [ ] 15. Mostrar el total combinado de tokens consumidos durante la sesión
-- [ ] 16. Mostrar al menos una métrica adicional real, como el nombre del modelo o el tiempo de respuesta
+- [x] 12. Leer el objeto usage de cada respuesta real de Groq
+- [x] 13. Acumular y mostrar los tokens de prompt
+- [x] 14. Acumular y mostrar los tokens de completado
+- [x] 15. Mostrar el total combinado de tokens consumidos durante la sesión
+- [x] 16. Mostrar al menos una métrica adicional real, como el nombre del modelo o el tiempo de respuesta
 
 ### Bloque 5: Persistencia de Sesión (3 tareas)
-- [ ] 17. Utilizar useEffect para recuperar el historial desde localStorage al montar el componente
-- [ ] 18. Guardar el historial en localStorage después de cada nuevo mensaje
-- [ ] 19. Incorporar un botón "Borrar conversación" que reinicie los mensajes y elimine los datos correspondientes de localStorage
+- [x] 17. Utilizar useEffect para recuperar el historial desde localStorage al montar el componente
+- [x] 18. Guardar el historial en localStorage después de cada nuevo mensaje
+- [x] 19. Incorporar un botón "Borrar conversación" que reinicie los mensajes y elimine los datos correspondientes de localStorage
 
 ### Bloque 6: Criterios de Evaluación (9 tareas)
-- [ ] 20. Groq recibe peticiones fetch con Authorization Bearer y Content-Type application/json
-- [ ] 21. El historial completo se envía en cada llamada, gestionando correctamente la comunicación stateless
-- [ ] 22. Se utiliza async/await y se muestra un estado de carga
-- [ ] 23. Los errores se capturan y se muestran mediante mensajes comprensibles
-- [ ] 24. useState gestiona correctamente mensajes, carga y métricas
-- [ ] 25. useEffect carga y sincroniza correctamente el historial con localStorage
-- [ ] 26. Los datos reales del objeto usage se acumulan correctamente
-- [ ] 27. La conversación sobrevive a una recarga y puede borrarse manualmente
-- [ ] 28. Existe al menos una métrica adicional visible más allá del consumo de tokens
+- [x] 20. Groq recibe peticiones fetch con Authorization Bearer y Content-Type application/json
+- [x] 21. El historial completo se envía en cada llamada, gestionando correctamente la comunicación stateless
+- [x] 22. Se utiliza async/await y se muestra un estado de carga
+- [x] 23. Los errores se capturan y se muestran mediante mensajes comprensibles
+- [x] 24. useState gestiona correctamente mensajes, carga y métricas
+- [x] 25. useEffect carga y sincroniza correctamente el historial con localStorage
+- [x] 26. Los datos reales del objeto usage se acumulan correctamente
+- [x] 27. La conversación sobrevive a una recarga y puede borrarse manualmente
+- [x] 28. Existe al menos una métrica adicional visible más allá del consumo de tokens
 
 ---
 
@@ -57,10 +57,10 @@
 | Configuración | 3 | 3 | ✅ Completado |
 | Interfaz Chat | 5 | 5 | ✅ Completado |
 | Async/Await | 3 | 3 | ✅ Completado |
-| Tokens/Métricas | 5 | 0 | ⏳ Próximo |
-| Persistencia | 3 | 0 | ⏳ Pendiente |
-| Evaluación | 9 | 0 | ⏳ Pendiente |
-| **TOTAL** | **28** | **11** | 🚀 En progreso |
+| Tokens/Métricas | 5 | 5 | ✅ Completado |
+| Persistencia | 3 | 3 | ✅ Completado |
+| Evaluación | 9 | 9 | ✅ Completado |
+| **TOTAL** | **28** | **28** | ✅ 100% |
 
 ---
 
@@ -92,8 +92,6 @@
 
 ## ✅ Próximos Pasos
 
-1. **Bloque 2:** Crear interfaz de chat con componente React
-2. **Bloque 3:** Implementar async/await y manejo de errores
-3. **Bloque 4:** Panel de tokens y métricas en tiempo real
-4. **Bloque 5:** Persistencia en localStorage
-5. **Validación final:** Criterios de evaluación (Bloque 6)
+1. ✅ Bloque 1-6: **COMPLETADO**
+2. 📝 Crear PR desde `feature/groq-chat` a `main`
+3. 🔍 Revisión final y merge
