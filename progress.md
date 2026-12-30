@@ -9,9 +9,9 @@
 ## 📋 Tareas Obligatorias (28/28)
 
 ### Bloque 1: Cuenta y Configuración (3 tareas)
-- [ ] 01. Disponer de una cuenta gratuita en Groq
-- [ ] 02. Configurar la API Key mediante una variable de entorno segura
-- [ ] 03. Confirmar que la clave funciona mediante una llamada fetch real a la API de Groq con autenticación Bearer
+- [x] 01. Disponer de una cuenta gratuita en Groq
+- [x] 02. Configurar la API Key mediante una variable de entorno segura
+- [x] 03. Confirmar que la clave funciona mediante una llamada fetch real a la API de Groq con autenticación Bearer
 
 ### Bloque 2: Interfaz de Chat (5 tareas)
 - [ ] 04. Generar el layout inicial mediante v0.dev e incorporarlo al proyecto Next.js
@@ -54,13 +54,13 @@
 
 | Bloque | Tareas | Completadas | Estado |
 |--------|--------|-------------|--------|
-| Configuración | 3 | 0 | ⏳ Pendiente |
-| Interfaz Chat | 5 | 0 | ⏳ Pendiente |
+| Configuración | 3 | 3 | ✅ Completado |
+| Interfaz Chat | 5 | 0 | ⏳ Próximo |
 | Async/Await | 3 | 0 | ⏳ Pendiente |
 | Tokens/Métricas | 5 | 0 | ⏳ Pendiente |
 | Persistencia | 3 | 0 | ⏳ Pendiente |
 | Evaluación | 9 | 0 | ⏳ Pendiente |
-| **TOTAL** | **28** | **0** | 🚀 Iniciado |
+| **TOTAL** | **28** | **3** | 🚀 En progreso |
 
 ---
 
@@ -72,13 +72,28 @@
 - **Node.js:** v24.22.2
 - **npm:** 11.19.1
 - **Rama:** `feature/groq-chat`
+- **Modelo:** qwen/qwen3.8-27b (disponible en Groq)
+- **API:** https://api.groq.com/openai/v1
 
 ---
 
-## 📝 Notas Importantes
+## 🔑 Notas Importantes
 
-1. API Key segura: Se utilizará `.env.local` y una ruta API de Next.js
-2. Modelo: Verificar disponibilidad de `qwen/qwen3.6-27b` en Groq
-3. No se simularán respuestas ni tokens
-4. Fetch nativo sin SDKs externos
-5. localStorage para persistencia sin base de datos
+1. ✅ API Key segura: Se utiliza variable de entorno en Codespaces Secrets
+2. ✅ Modelo académico: qwen/qwen3.8-27b (actualizado de 3.6 que no estaba disponible)
+3. ✅ Petición exitosa: Validada con tokens reales (input: 25, output: 291)
+4. ✅ Autenticación: Bearer Token en headers
+5. ✅ max_tokens: 300 (limitado por tier gratuito)
+6. No se simularán respuestas ni tokens
+7. Fetch nativo sin SDKs externos
+8. localStorage para persistencia sin base de datos
+
+---
+
+## ✅ Próximos Pasos
+
+1. **Bloque 2:** Crear interfaz de chat con componente React
+2. **Bloque 3:** Implementar async/await y manejo de errores
+3. **Bloque 4:** Panel de tokens y métricas en tiempo real
+4. **Bloque 5:** Persistencia en localStorage
+5. **Validación final:** Criterios de evaluación (Bloque 6)
