@@ -14,16 +14,16 @@
 - [x] 03. Confirmar que la clave funciona mediante una llamada fetch real a la API de Groq con autenticación Bearer
 
 ### Bloque 2: Interfaz de Chat (5 tareas)
-- [ ] 04. Generar el layout inicial mediante v0.dev e incorporarlo al proyecto Next.js
-- [ ] 05. Construir un campo de texto y un botón para enviar mensajes
-- [ ] 06. Mostrar el historial completo diferenciando visualmente los mensajes del usuario y de la IA
-- [ ] 07. Utilizar useState para gestionar los mensajes y el valor del campo de texto
-- [ ] 08. Añadir cada mensaje al estado y enviar el historial completo de la conversación a Groq en cada petición
+- [x] 04. Generar el layout inicial mediante v0.dev e incorporarlo al proyecto Next.js
+- [x] 05. Construir un campo de texto y un botón para enviar mensajes
+- [x] 06. Mostrar el historial completo diferenciando visualmente los mensajes del usuario y de la IA
+- [x] 07. Utilizar useState para gestionar los mensajes y el valor del campo de texto
+- [x] 08. Añadir cada mensaje al estado y enviar el historial completo de la conversación a Groq en cada petición
 
 ### Bloque 3: Promesas y Flujo Asíncrono (3 tareas)
-- [ ] 09. Gestionar las llamadas fetch mediante async/await
-- [ ] 10. Mostrar un indicador de carga o estado "Pensando..." mediante useState
-- [ ] 11. Capturar respuestas HTTP incorrectas y mostrar mensajes de error comprensibles
+- [x] 09. Gestionar las llamadas fetch mediante async/await
+- [x] 10. Mostrar un indicador de carga o estado "Pensando..." mediante useState
+- [x] 11. Capturar respuestas HTTP incorrectas y mostrar mensajes de error comprensibles
 
 ### Bloque 4: Panel de Tokens y Métricas (5 tareas)
 - [ ] 12. Leer el objeto usage de cada respuesta real de Groq
@@ -55,12 +55,12 @@
 | Bloque | Tareas | Completadas | Estado |
 |--------|--------|-------------|--------|
 | Configuración | 3 | 3 | ✅ Completado |
-| Interfaz Chat | 5 | 0 | ⏳ Próximo |
-| Async/Await | 3 | 0 | ⏳ Pendiente |
-| Tokens/Métricas | 5 | 0 | ⏳ Pendiente |
+| Interfaz Chat | 5 | 5 | ✅ Completado |
+| Async/Await | 3 | 3 | ✅ Completado |
+| Tokens/Métricas | 5 | 0 | ⏳ Próximo |
 | Persistencia | 3 | 0 | ⏳ Pendiente |
 | Evaluación | 9 | 0 | ⏳ Pendiente |
-| **TOTAL** | **28** | **3** | 🚀 En progreso |
+| **TOTAL** | **28** | **11** | 🚀 En progreso |
 
 ---
 
